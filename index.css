@@ -1,0 +1,109 @@
+html { scroll-behavior: smooth; background: #1b1a2e; }
+
+body {
+  margin: 0;
+  padding-bottom: 40px;
+  min-height: 100vh;
+  color: #fbf1ea;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  background:
+    radial-gradient(900px 600px at 8% 0%,    rgba(224, 102, 143, 0.45), transparent 60%),
+    radial-gradient(800px 700px at 100% 25%, rgba(120, 180, 125, 0.35), transparent 60%),
+    radial-gradient(900px 700px at 40% 100%, rgba(246, 201, 213, 0.22), transparent 60%),
+    linear-gradient(160deg, #15301f 0%, #1b1a2e 55%, #2b1232 100%);
+  background-attachment: fixed;
+}
+
+/* Sign up / sign in link (first link on the page) */
+body > a:first-child {
+  display: block;
+  width: max-content;
+  margin: 14px 24px 0 auto;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fbf1ea;
+  text-decoration: none;
+  border: 1px solid rgba(246, 201, 213, 0.55);
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+
+body > a:first-child:hover { background: #f6c9d5; color: #3a1230; }
+
+/* Header and menu */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 14px 24px 12px;
+  text-align: center;
+  background: rgba(21, 18, 32, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(246, 201, 213, 0.18);
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  background: linear-gradient(90deg, #fbdbe4, #e58aa8 50%, #b8e0b0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+header ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header a {
+  display: block;
+  padding: 6px 14px;
+  color: #fbf1ea;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+
+header a:hover,
+header a:focus-visible { background: #f6c9d5; color: #3a1230; outline: none; }
+
+/* Main text */
+main { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+.hero { padding: 80px 0 50px; text-align: center; }
+
+.hero h2 {
+  max-width: 26em;
+  margin: 0 auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  line-height: 1.45;
+  letter-spacing: 0.5px;
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Photos */
+body > img {
+  display: block;
+  width: min(1100px, 92%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0 auto 28px;
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(246, 201, 213, 0.25);
+}
+
+footer { text-align: center; color: #d9c9d0; }
